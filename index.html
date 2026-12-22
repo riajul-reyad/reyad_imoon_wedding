@@ -1,0 +1,39 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>বিয়ের আমন্ত্রণ</title>
+<link href="https://fonts.googleapis.com/css2?family=Galada&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body class="locked">
+<div id="gate">
+ <p>একটি খবর আছে…</p>
+ <div id="env"><div class="peek" data-scene="peek"></div><div class="back"></div>
+  <div class="card"><svg viewBox="0 0 40 36" width="56" aria-hidden="true"><path d="M20 33C-12 12 10-8 20 10C30-8 52 12 20 33Z" fill="none" stroke="#7a1325" stroke-width="1.5"/></svg><b data-k="couple"></b><span data-k="dateText"></span></div>
+  <img class="pocket" src="assets/pocket.webp" alt="">
+  <div class="flap"><div class="front"><img src="assets/flap.webp" alt=""><b data-k="couple"></b></div><img class="inside" src="assets/flap-in.webp" alt=""></div>
+  <img class="thread l" src="assets/thread-l.webp" alt=""><img class="thread r" src="assets/thread-r.webp" alt="">
+  <button id="seal" aria-label="খাম খুলুন"></button></div>
+ <p id="hint">সিলটি ছুঁয়ে খুলুন</p>
+</div>
+<div id="fx" aria-hidden="true"></div>
+<main>
+ <section><div data-scene="run"></div><h1>আমরা বিয়ে করছি!</h1><h3 data-k="couple"></h3><p data-k="dateText"></p></section>
+ <i data-thread="heart"></i>
+ <section class="couple" aria-label="বর ও কনে"><div data-scene="story"></div>
+  <div class="scroll"><p>বিসমিল্লাহির রাহমানির রাহিম</p><p class="big">দুই পরিবারের পক্ষ থেকে</p>
+  <p data-k="groomParents"></p><h3 data-k="groom"></h3><img src="assets/flower.webp" alt="">
+  <p data-k="brideParents"></p><h3 data-k="bride"></h3></div></section>
+ <section class="letter"><h2>আমন্ত্রণ</h2><p data-k="message"></p><p data-k="families"></p></section>
+ <i data-thread="pulse"></i>
+ <section><div data-scene="wave"></div><h2>আর মাত্র</h2><div id="count" aria-live="off"></div></section>
+ <i data-thread="knot"></i>
+ <section><h2>কবে, কোথায়</h2><div id="events"></div></section>
+ <section><div data-scene="post"></div><h2>আপনি কি আসছেন?</h2>
+  <form id="rsvp"><input name="n" placeholder="আপনার নাম" required><div class="choice"><label><input type="radio" name="a" value="হ্যাঁ, আসছি" checked><span>হ্যাঁ, আসছি</span></label><label><input type="radio" name="a" value="দুঃখিত, পারছি না"><span>দুঃখিত, পারছি না</span></label></div><input name="g" type="number" min="1" max="20" value="1" aria-label="অতিথি সংখ্যা"><textarea name="m" placeholder="শুভকামনা লিখুন"></textarea><button class="btn">চিঠি পাঠান</button></form>
+  <p>যোগাযোগ: <a id="tel"></a></p></section>
+ <i data-thread="heart"></i>
+ <section><div data-scene="rickshaw"></div><h2>দেখা হবে!</h2><p>ধন্যবাদ। আপনার দোয়াই আমাদের সবচেয়ে বড় উপহার।</p><h3 data-k="couple"></h3></section>
+</main>
+<div id="player">
+ <button id="play" aria-label="গান চালান"><svg viewBox="0 0 24 24"><path class="i-on" d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8"/><path class="i-off" d="M3 9h4l5-4v14l-5-4H3zM15 9l6 6M21 9l-6 6"/><path class="i-pause" d="M8 5v14M16 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+ <div id="info"><b id="song"></b><span id="artist"></span><small id="film"></small></div>
+ <button id="mute" aria-label="ছোট করুন"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="on" d="M16 8q4 4 0 8"/><path class="off" d="M15 9l6 6M21 9l-6 6"/></svg></button>
+ <audio id="audio" loop preload="metadata"></audio>
+</div><script src="config.js"></script><script src="script.js"></script></body></html>
